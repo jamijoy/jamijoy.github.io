@@ -14,8 +14,8 @@
     <!-- ======= Hero Section ======= -->
     <section id="hero">
       <div class="" data-aos="fade-in">
-        <h1 class="text-center float-center">Project One</h1>
-        <h4 class="text-center float-center">Project Description...</h4>
+        <h1 class="text-center float-center">Projects Showcase</h1>
+        <h4 class="text-center float-center">Selected software, data, web, and digital products built for real-world use</h4>
         <div class="row">
           <div class="col-md-6 col-lg-6 d-flex justify-content-end align-items-center" data-aos="zoom-in" data-aos-delay="100">
             <div class="p-4 py-4">
@@ -50,9 +50,9 @@
       <div class="container" data-aos="fade-up">
         <div class="section-title text-center">
 
-          <h2> About This Project </h2>
-          <p class="separator"> 
-              This project is a web application built using the Laravel framework. It serves as a platform for managing and organizing various tasks and projects. The application features a user-friendly interface, allowing users to create, update, and track their projects efficiently. With its robust functionality and intuitive design, this project aims to enhance productivity and streamline project management processes.
+          <h2> About This Showcase </h2>
+          <p class="separator">
+            A selection of data science, web application, and enterprise projects spanning analytics, operations, and digital platforms. Each project demonstrates a practical approach to solving business problems, choosing suitable technology, and delivering measurable outcomes.
           </p>
 
         </div>
@@ -312,85 +312,99 @@
 
         <div class="proj__inner">
           <p class="proj__eyebrow">Selected Work</p>
-          <h2 class="proj__heading">Projects that shipped, scaled, and held up in production</h2>
-          <p class="proj__sub">A few things I've built recently — with the numbers that mattered when they went live.</p>
+          <h2 class="proj__heading">Software and data projects built to solve practical problems</h2>
+          <p class="proj__sub">Explore selected work across analytics, forecasting, customer intelligence, logistics, and enterprise web platforms.</p>
 
           <div class="proj__grid">
 
-            <!-- Card 1 -->
+            <!-- Sales Forecasting -->
             <article class="card">
               <div class="card__top">
                 <div>
-                  <h3 class="card__title"><a href="#">Ledgerly — Billing Platform</a></h3>
-                  <p class="card__role">Lead Backend Engineer</p>
+                  <h3 class="card__title"><a href="/sales-prediction/">Sales Prediction</a></h3>
+                  <p class="card__role">Data Science &amp; Analytics</p>
                 </div>
                 <span class="card__status">Live</span>
               </div>
-              <p class="card__desc">
-                Rebuilt the invoicing and payments core for a B2B SaaS product, moving from a monolith
-                job queue to an event-driven pipeline that could handle retries, partial refunds, and
-                multi-currency billing without manual reconciliation.
-              </p>
+              <p class="card__desc">A forecasting workflow that compares machine-learning approaches and transforms historical sales data into practical demand insights for inventory and revenue planning.</p>
               <div class="card__metrics">
-                <span class="metric-up">↑ 99.98% uptime</span>
-                <span class="metric-down">↓ 60% invoice errors</span>
-                <span class="metric-neutral">3.2M events/mo</span>
+                <span class="metric-up">↑ Forecast-driven planning</span>
+                <span class="metric-neutral">Python</span>
+                <span class="metric-neutral">Model evaluation</span>
               </div>
-              <div class="card__stack">
-                <span class="tag">Node.js</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">Kafka</span>
-                <span class="tag">AWS</span>
-              </div>
-              <div class="card__links">
-                <a href="#">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>
-                  View case study
-                </a>
-                <a href="#">
-                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5v-1.75c-2.78.62-3.37-1.37-3.37-1.37-.46-1.19-1.11-1.51-1.11-1.51-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.12 2.91.86.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.05 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.92-2.34 4.78-4.57 5.04.36.32.68.94.68 1.9v2.82c0 .28.18.6.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
-                  Source
-                </a>
-              </div>
+              <div class="card__stack"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">Visualization</span></div>
+              <div class="card__links"><a href="/sales-prediction/"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>View project</a></div>
             </article>
 
-            <!-- Card 2 -->
+            <!-- Movie Recommendation -->
             <article class="card">
               <div class="card__top">
                 <div>
-                  <h3 class="card__title"><a href="#">Pulse — Ops Dashboard</a></h3>
-                  <p class="card__role">Full-Stack Engineer</p>
+                  <h3 class="card__title"><a href="/movie-recommendation/">Movie Recommendation</a></h3>
+                  <p class="card__role">Machine Learning</p>
                 </div>
-                <span class="card__status beta">Beta</span>
+                <span class="card__status beta">Prototype</span>
               </div>
-              <p class="card__desc">
-                A real-time monitoring dashboard for a logistics team tracking 40+ warehouse feeds.
-                Replaced a stack of spreadsheets with live charts, anomaly alerts, and a query builder
-                non-technical staff could actually use.
-              </p>
+              <p class="card__desc">A recommendation experience that identifies similar titles from movie attributes and user preferences, making large entertainment catalogs easier to explore.</p>
               <div class="card__metrics">
-                <span class="metric-up">↑ 4x faster triage</span>
-                <span class="metric-neutral">40 live feeds</span>
-                <span class="metric-neutral">120ms p95</span>
+                <span class="metric-up">↑ Personalized discovery</span>
+                <span class="metric-neutral">Similarity search</span>
+                <span class="metric-neutral">Content-based</span>
               </div>
-              <div class="card__stack">
-                <span class="tag">React</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">WebSockets</span>
-                <span class="tag">Redis</span>
-              </div>
-              <div class="card__links">
-                <a href="#">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>
-                  View case study
-                </a>
-                <a href="#">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/></svg>
-                  Live demo
-                </a>
-              </div>
+              <div class="card__stack"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span></div>
+              <div class="card__links"><a href="/movie-recommendation/"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>View project</a></div>
             </article>
 
+            <!-- Customer Segmentation -->
+            <article class="card">
+              <div class="card__top">
+                <div>
+                  <h3 class="card__title"><a href="/customer-segmentation/">Customer Segmentation</a></h3>
+                  <p class="card__role">Data Science &amp; Business Intelligence</p>
+                </div>
+                <span class="card__status">Live</span>
+              </div>
+              <p class="card__desc">An unsupervised-learning analysis that groups customers by behavior and reveals distinct segments for targeted marketing, retention, and product decisions.</p>
+              <div class="card__metrics"><span class="metric-up">↑ Actionable segments</span><span class="metric-neutral">PCA</span><span class="metric-neutral">Clustering</span></div>
+              <div class="card__stack"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Plotly</span><span class="tag">K-Means</span></div>
+              <div class="card__links"><a href="/customer-segmentation/"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>View project</a></div>
+            </article>
+
+            <!-- Paperfly -->
+            <article class="card">
+              <div class="card__top">
+                <div><h3 class="card__title"><a href="https://operation.paperfly.com.bd/">Paperfly Delivery Operations</a></h3><p class="card__role">Enterprise ERP &amp; Operations</p></div>
+                <span class="card__status">Production</span>
+              </div>
+              <p class="card__desc">Contributing to operational workflows for a nationwide delivery network, covering merchants, logistics activity, and day-to-day service management.</p>
+              <div class="card__metrics"><span class="metric-up">Nationwide operations</span><span class="metric-neutral">ERP</span><span class="metric-neutral">Web platform</span></div>
+              <div class="card__stack"><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">REST API</span><span class="tag">JavaScript</span></div>
+              <div class="card__links"><a href="https://operation.paperfly.com.bd/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>Open platform</a></div>
+            </article>
+
+            <!-- Bili -->
+            <article class="card">
+              <div class="card__top">
+                <div><h3 class="card__title"><a href="https://www.bili.com.bd/">Bili Digital Platforms</a></h3><p class="card__role">Merchant &amp; Customer Products</p></div>
+                <span class="card__status">Production</span>
+              </div>
+              <p class="card__desc">Development of customer-facing and merchant-facing digital experiences supporting onboarding, transactions, account access, and commercial operations.</p>
+              <div class="card__metrics"><span class="metric-up">Multi-platform experience</span><span class="metric-neutral">Payments</span><span class="metric-neutral">Merchant tools</span></div>
+              <div class="card__stack"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">JavaScript</span><span class="tag">MySQL</span></div>
+              <div class="card__links"><a href="https://merchant.bili.com.bd/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>Open merchant panel</a></div>
+            </article>
+
+            <!-- Land Portal -->
+            <article class="card">
+              <div class="card__top">
+                <div><h3 class="card__title"><a href="https://land.gov.bd/">Land Ministry Portals</a></h3><p class="card__role">Government Digital Services</p></div>
+                <span class="card__status">Production</span>
+              </div>
+              <p class="card__desc">Public and operational digital services for land information, citizen requests, document workflows, and secure online payments.</p>
+              <div class="card__metrics"><span class="metric-up">Public-service workflow</span><span class="metric-neutral">Citizen portal</span><span class="metric-neutral">Payment portal</span></div>
+              <div class="card__stack"><span class="tag">Laravel</span><span class="tag">MySQL</span><span class="tag">Secure APIs</span><span class="tag">Web</span></div>
+              <div class="card__links"><a href="https://land.gov.bd/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4L11 8L6 12"/></svg>Open portal</a></div>
+            </article>
           </div>
         </div>
       </section>
